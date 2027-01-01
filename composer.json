@@ -16,7 +16,7 @@
     "require": {
         "php": "^8.4",
         "doctrine/coding-standard": "^14",
-        "slevomat/coding-standard": "^8.32",
+        "slevomat/coding-standard": "^8.32.1",
         "squizlabs/php_codesniffer": "^4.0.5"
     },
     "require-dev": {
